@@ -1,13 +1,14 @@
 {
-	"LastMajorVersion":"5.47",
+	"LastMajorVersion":"5.67",
 	"UpdateNotes":
 	[	
-		"New Outline tool",
-		"CMYK color format support",
-		"Quick navigation by frames",
-		"New color quantizer (Layer menu)",
-		"Gestures support in Preview",
-		"Localization fix suggestions (Settings)"
+		"Frame groups",
+		"Local MP4 encoder",
+		"120 Hz support",
+		"AI palette maker",
+		"Aseprite export",
+		"MELMOD format support",
+		"Improved performance"
 	],
 	"AdIntervalMinutes":15,
 	"Ads":
@@ -16,10 +17,11 @@
 		{"Url":"https://store.steampowered.com/app/1204050/Pixel_Studio_for_pixel_art/","ImageUrl":"https://raw.githubusercontent.com/hippogamesunity/GameParams/master/PixelStudio/Ads/Steam.png"},
 		{"Url":"https://twitter.com/PixelStudioTeam/status/1275178789157421056","ImageUrl":"https://raw.githubusercontent.com/hippogamesunity/GameParams/master/PixelStudio/Ads/Aseprite.png"},
 		{"Url":"https://play.google.com/store/apps/details?id=com.hippogames.littlebigheroes","ImageUrl":"https://raw.githubusercontent.com/hippogamesunity/GameParams/master/PixelStudio/Ads/LittleBigHeroes.png"}
+		{"Url":"https://play.google.com/store/apps/details?id=com.hippogames.chillcad","ImageUrl":"https://raw.githubusercontent.com/hippogamesunity/GameParams/master/PixelStudio/Ads/ChillCAD.png"}
 	],
 	"SundaySale":true,
 	"RandomMonthlySales":0,
 	"FixedSales":[],
 	"HolidaySales":["07/04/*","11/11/*","12/25/*","01/01/*"],
-	"RuPaymentLink":"https://vk.com/pixelstudio_app?w=wall-167549562_13881"
+	"RuPaymentLink":""
 }

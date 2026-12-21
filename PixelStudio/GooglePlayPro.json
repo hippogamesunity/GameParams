@@ -1,13 +1,14 @@
 {
-	"LastMajorVersion":"5.47",
+	"LastMajorVersion":"5.67",
 	"UpdateNotes":
 	[	
-		"New Outline tool",
-		"CMYK color format support",
-		"Quick navigation by frames",
-		"New color quantizer (Layer menu)",
-		"Gestures support in Preview",
-		"Localization fix suggestions (Settings)"
+		"Frame groups",
+		"Local MP4 encoder",
+		"120 Hz support",
+		"AI palette maker",
+		"Aseprite export",
+		"MELMOD format support",
+		"Improved performance"
 	],
 	"AdIntervalMinutes":99,
 	"Ads":
@@ -15,5 +16,5 @@
 	"SundaySale":false,
 	"RandomMonthlySales":0,
 	"FixedSales":[],
-	"RuPaymentLink":"https://vk.com/pixelstudio_app?w=wall-167549562_13881"
+	"RuPaymentLink":""
 }
