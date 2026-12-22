@@ -1,10 +1,14 @@
 {
-	"LastMajorVersion":"5.42",
+	"LastMajorVersion":"5.67",
 	"UpdateNotes":
 	[	
-		"You can create sprite and brush collections now",
-		"Bulk link / unlink frames (Layer Manager)",
-		"Technical issues fixed"
+		"Frame groups",
+		"Local MP4 encoder",
+		"120 Hz support",
+		"AI palette maker",
+		"Aseprite export",
+		"MELMOD format support",
+		"Improved performance"
 	],
 	"AdIntervalMinutes":15,
 	"Ads":
