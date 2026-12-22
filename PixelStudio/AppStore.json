@@ -10,7 +10,8 @@
 	"Ads":
 	[
 		{"Url":"https://apps.apple.com/app/id1477015249","ImageUrl":"https://raw.githubusercontent.com/hippogamesunity/GameParams/master/PixelStudio/Ads/AppStoreMac.png"},		
-		{"Url":"https://github.com/hippogamesunity/PixelStudioHub/wiki/Aseprite-import-and-export","ImageUrl":"https://raw.githubusercontent.com/hippogamesunity/GameParams/master/PixelStudio/Ads/Aseprite.png"}
+		{"Url":"https://github.com/hippogamesunity/PixelStudioHub/wiki/Aseprite-import-and-export","ImageUrl":"https://raw.githubusercontent.com/hippogamesunity/GameParams/master/PixelStudio/Ads/Aseprite.png"},
+		{"Url":"itms-apps://apps.apple.com/app/id6850168061","ImageUrl":"https://raw.githubusercontent.com/hippogamesunity/GameParams/master/PixelStudio/Ads/ChillCAD.png"}
 	],
 	"SundaySale":true,
 	"RandomMonthlySales":0,
