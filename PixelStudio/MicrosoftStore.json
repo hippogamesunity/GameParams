@@ -1,19 +1,21 @@
 {
-	"LastMajorVersion":"5.47",
+	"LastMajorVersion":"5.70",
 	"UpdateNotes":
 	[	
-		"New Outline tool",
-		"CMYK color format support",
-		"Quick navigation by frames",
-		"New color quantizer (Layer menu)",
-		"Gestures support in Preview",
-		"Localization fix suggestions (Settings)"
+		"Frame groups",
+		"Local MP4 encoder",
+		"120 Hz support",
+		"AI palette maker",
+		"Aseprite export",
+		"MELMOD format support",
+		"Improved performance"
 	],
 	"AdIntervalMinutes":99,
 	"Ads":
 	[
 		{"Url":"https://github.com/hippogamesunity/PixelStudioHub/wiki/Aseprite-import-and-export","ImageUrl":"https://raw.githubusercontent.com/hippogamesunity/GameParams/master/PixelStudio/Ads/Aseprite.png"},
-		{"Url":"https://www.microsoft.com/en-us/p/kinda-heroes-side-view-scroll-rpg-rescue-the-princess/9p0t94r6pq08","ImageUrl":"https://raw.githubusercontent.com/hippogamesunity/GameParams/master/PixelStudio/Ads/KindaHeroes.png"}
+		{"Url":"https://www.microsoft.com/en-us/p/kinda-heroes-side-view-scroll-rpg-rescue-the-princess/9p0t94r6pq08","ImageUrl":"https://raw.githubusercontent.com/hippogamesunity/GameParams/master/PixelStudio/Ads/KindaHeroes.png"},
+		{"Url":"https://apps.microsoft.com/detail/9pjd93qrzlb0","ImageUrl":"https://raw.githubusercontent.com/hippogamesunity/GameParams/master/PixelStudio/Ads/ChillCAD.png"}
 	],
 	"SundaySale":true,
 	"RandomMonthlySales":0,
